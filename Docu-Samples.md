@@ -17,3 +17,9 @@
 
 [eren.buldum@gmail.com](mailto:eren.buldum@gmail.com)
 
+<div align="left">
+ <a href="https://www.youtube.com/watch?v=siO6dkqidc4">
+ <img src="https://img.youtube.com/vi/siO6dkqidc4.jpg" style="width:100%;">
+ </a>
+</div>
+
