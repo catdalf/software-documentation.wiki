@@ -6,12 +6,12 @@
 
 ### Summary
 
-Here you will find features provided by a website.
+Here you will find features provided by a website which will be used for .
 
 ### Detailed Overview
 
-You can use the website to:
-* Identify the tasks that has been given to you.
+The actions you can take may vary according to the role assigned to you on the website however to sum up these actions:
+* Add.
 * 
 
 ### Example
@@ -20,17 +20,22 @@ _In this section provide an example of the conceptual information you plan to pr
 
 
 
-Task topic:
+
 
 
 
 ## Task
+**Create**
 
 ### Summary
 
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+
 
 ### Prerequisites
+
+* The user of the website needs to have permission to perform "CREATE" task.
+* 
+
 
 _In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
 
