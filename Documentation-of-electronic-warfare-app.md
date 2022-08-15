@@ -19,11 +19,11 @@
 #### 2.6 User Documentation
 #### 2.7 Assumptions and Dependencies
 
-## 3. [External Interface Requirements](#Title-of-my-document)
-#### 3.1 [User Interfaces](#Subtitle-of-my-topic)
-#### 3.2 [Hardware Interfaces](#Subtitle-of-my-topic)
-#### 3.3 [Software Interfaces](#Subtitle-of-my-topic)
-#### 3.4 [Communication Interfaces](#Subtitle-of-my-topic)
+## 3. [External Interface Requirements](#External-Interface-Requirements)
+#### 3.1 User Interfaces
+#### 3.2 Hardware Interfaces
+#### 3.3 Software Interfaces
+#### 3.4 Communication Interfaces
 
 ## 4. [System Features](#Title-of-my-document)
 #### 4.1 [System Feature 1](#Subtitle-of-my-topic)
@@ -43,6 +43,7 @@
 #### [**Appendix A: Glossary**](#Subtitle-of-my-topic)
 #### [**Appendix B: Analysis Models**](#Subtitle-of-my-topic)
 #### [**Appendix C: To Be Determined List**](#Subtitle-of-my-topic)
+
 
 
 
