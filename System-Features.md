@@ -12,6 +12,8 @@ This can be summarized with an UML diagram like:
   
 #### 4.2 DELETE
 Delete function allows different kind of users to delete instances from their own tables.
+This can be summarized with an UML diagram like:
+![](https://github.com/catdalf/software-documentation/blob/main/usecasev3.jpg)
 
 
 #### 4.3 UPDATE
