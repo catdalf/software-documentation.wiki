@@ -1,4 +1,4 @@
-# Software Requirement Specification for Electronic Warfare Repository Website
+# Software Requirement Specification for Electronic Warfare Repository App
 
 
 
