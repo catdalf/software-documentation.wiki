@@ -10,14 +10,14 @@
 #### 1.4 [Product Scope](#Subtitle-of-my-topic)
 #### 1.5 [Definitions and Acronyms](#Subtitle-of-my-topic)
 
-## 2. [Overall Description](#Title-of-my-document)
-#### 2.1 [Product Perspective](#Subtitle-of-my-topic)
-#### 2.2 [Product Functions](#Subtitle-of-my-topic)
-#### 2.3 [User Classes and Characteristics](#Subtitle-of-my-topic)
-#### 2.4 [Operating Environment](#Subtitle-of-my-topic)
-#### 2.5 [Design and Implementation Constraints](#Subtitle-of-my-topic)
-#### 2.6 [User Documentation](#Subtitle-of-my-topic)
-#### 2.7 [Assumptions and Dependencies](#Subtitle-of-my-topic)
+## 2. [Overall Description](Overall Description)
+#### 2.1 [Product Perspective]
+#### 2.2 [Product Functions]
+#### 2.3 [User Classes and Characteristics]
+#### 2.4 [Operating Environment]
+#### 2.5 [Design and Implementation Constraints]
+#### 2.6 [User Documentation]
+#### 2.7 [Assumptions and Dependencies]
 
 ## 3. [External Interface Requirements](#Title-of-my-document)
 #### 3.1 [User Interfaces](#Subtitle-of-my-topic)
