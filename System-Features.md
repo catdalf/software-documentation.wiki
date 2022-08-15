@@ -20,3 +20,4 @@ This can be summarized with an UML diagram like:
 Update function allows different kind of users to update instances of their own tables.
 ![](https://github.com/catdalf/software-documentation/blob/main/usecasev4.jpg)
 #### 4.4 CREATE
+Create function is only available for the system administrator. System administrator is able to create both new users and roles for the app.
