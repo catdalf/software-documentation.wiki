@@ -25,11 +25,10 @@
 #### 3.4 Communication Interfaces
 
 ## 4. [System Features](System-Features)
-####  [Add])
-####  [Delete]
-####  [Update]
-####  [Create]
-
+####  Add
+####  Delete
+####  Update
+####  Create
 
 
 
