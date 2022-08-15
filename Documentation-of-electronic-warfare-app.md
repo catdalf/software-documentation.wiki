@@ -4,7 +4,7 @@
 
 # Table of Contents
 ## 1. [Introduction](Introduction)
-#### 1.1 [Purpose](Introduction-purpose)
+#### 1.1 [Purpose](Purpose)
 #### 1.2 [Document Conventions](#Subtitle-of-my-topic)
 #### 1.3 [Intended Auidence and Reading Suggestions](#Subtitle-of-my-topic)
 #### 1.4 [Product Scope](#Subtitle-of-my-topic)
@@ -46,7 +46,7 @@
 
 ## 1. [Introduction](#Title-of-my-document)
 
-#### 1.1 [Purpose](#Subtitle-of-my-topic)
+#### 1.1[Purpose](#Subtitle-of-my-topic)
 The purpose of this document is to build an app to manage tables of engineers involved in electronic warfare company but also to store large amount of information about users of this app.
 #### 1.2 [Document Conventions](#Subtitle-of-my-topic)
 This template was taken from https://web.cs.dal.ca/~hawkey/3130/srs_template-ieee.doc.
