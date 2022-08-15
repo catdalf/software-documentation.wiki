@@ -10,7 +10,7 @@
 #### 1.4 Product Scope
 #### 1.5 Definitions and Acronyms
 
-## 2. [Overall Description](Overall Description)
+## 2. [Overall Description](Overall-Description)
 #### 2.1 Product Perspective
 #### 2.2 Product Functions
 #### 2.3 User Classes and Characteristics
