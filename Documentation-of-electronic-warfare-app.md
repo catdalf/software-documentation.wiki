@@ -4,7 +4,7 @@
 
 # Table of Contents
 ## 1. [Introduction](Introduction)
-#### 1.1 [Purpose](#Subtitle-of-my-topic)
+#### 1.1 [Purpose](Purpose)
 #### 1.2 [Document Conventions](#Subtitle-of-my-topic)
 #### 1.3 [Intended Auidence and Reading Suggestions](#Subtitle-of-my-topic)
 #### 1.4 [Product Scope](#Subtitle-of-my-topic)
