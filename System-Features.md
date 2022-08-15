@@ -17,4 +17,6 @@ This can be summarized with an UML diagram like:
 
 
 #### 4.3 UPDATE
+Update function allows different kind of users to update instances of their own tables.
+![](https://github.com/catdalf/software-documentation/blob/main/usecasev4.jpg)
 #### 4.4 CREATE
