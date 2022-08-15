@@ -16,8 +16,7 @@
 #### 2.3 User Classes and Characteristics
 #### 2.4 Operating Environment
 #### 2.5 Design and Implementation Constraints
-#### 2.6 User Documentation
-#### 2.7 Assumptions and Dependencies
+#### 2.6 Assumptions and Dependencies
 
 ## 3. [External Interface Requirements](External-Interface-Requirements)
 #### 3.1 User Interfaces
