@@ -24,7 +24,7 @@
 #### 3.3 Software Interfaces
 #### 3.4 Communication Interfaces
 
-## 4. [System Features](System Features)
+## 4. [System Features](System-Features)
 #### 4.1 [System Feature 1](#Subtitle-of-my-topic)
 #### 4.2 [System Feature 2](#Subtitle-of-my-topic)
 
